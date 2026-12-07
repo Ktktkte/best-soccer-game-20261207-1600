@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Cup Soccer — Teal Strikers vs Coral Rovers</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0f172a; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    color: #e2e8f0;
+  }
+  h1 { font-size: 20px; margin: 12px 0 8px; letter-spacing: 1px; }
+  h1 span.teal { color: #2dd4bf; }
+  h1 span.coral { color: #fb7185; }
+  canvas {
+    display: block;
+    background: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 8px;
+    max-width: 96vw;
+    max-height: 82vh;
+  }
+  p.hint { font-size: 13px; color: #94a3b8; margin: 8px 0 12px; text-align: center; }
+</style>
+</head>
+<body>
+<h1>HARBOR CUP SOCCER — <span class="teal">TEAL STRIKERS</span> vs <span class="coral">CORAL ROVERS</span></h1>
+<canvas id="game" width="960" height="600"></canvas>
+<p class="hint">Move: WASD / Arrows &nbsp;·&nbsp; Sprint: Shift &nbsp;·&nbsp; Pass: Space / Left-click (aim with mouse) &nbsp;·&nbsp; Shoot: S / Right-click, hold to charge &nbsp;·&nbsp; Pause: P &nbsp;·&nbsp; Restart: R</p>
+<script src="src/config.js"></script>
+<script src="src/input.js"></script>
+<script src="src/world.js"></script>
+<script src="src/ball.js"></script>
+<script src="src/players.js"></script>
+<script src="src/match.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
